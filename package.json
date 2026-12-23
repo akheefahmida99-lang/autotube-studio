@@ -1,9 +1,10 @@
+
 {
   "name": "autotube-ai-android",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "scripts": {
-    "build": "mkdir -p www && cp -R web/. www/",
+    "build": "mkdir -p www && cp index.html manifest.json sw.js www/",
     "android:sync": "npx cap sync android"
   },
   "dependencies": {
