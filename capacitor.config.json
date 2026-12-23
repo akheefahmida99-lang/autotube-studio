@@ -1,0 +1,8 @@
+{
+  "appId": "com.autotube.ai",
+  "appName": "AutoTube AI",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
